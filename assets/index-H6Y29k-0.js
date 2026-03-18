@@ -29994,11 +29994,7 @@ function LI() {
                 className:
                   "text-3xl md:text-5xl font-cinzel font-bold text-foreground",
                 "data-testid": "text-legend-heading",
-                children: "The Legend",
-              }),
-              w.jsx("p", {
-                className: "text-lg text-muted-foreground max-w-2xl mx-auto",
-                children: "Real culture. Real history. Real meaning.",
+                children: "Humanoid Atlas",
               }),
               w.jsx("div", {
                 className:
