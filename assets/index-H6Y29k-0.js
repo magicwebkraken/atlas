@@ -30268,7 +30268,7 @@ function UI() {
               w.jsx("p", {
                 className: "text-muted-foreground text-lg max-w-2xl mx-auto",
                 "data-testid": "text-chart-subtitle",
-                children: "Watch Claude's ascension in real-time",
+                children: "Watch Atlas's ascension in real-time",
               }),
             ],
           }),
